@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#171717">
+    <title>MPL Lifestyle | Style That Moves With You</title>
+    <meta name="description"
+        content="Discover men's and women's fashion at MPL Lifestyle. Explore everyday essentials, statement looks and wardrobe favourites.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --ink: #171717;
+            --muted: #777;
+            --paper: #f7f5f2;
+            --cream: #eee9e2;
+            --accent: #b98b62;
+            --accent2: #d8b99a;
+            --white: #fff;
+            --line: #e9e4de;
+            --green: #25D366
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--ink);
+            background: #fff;
+            min-width: 320px;
+            overflow-x: hidden;
+            padding-bottom: 96px
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit
+        }
+
+        button,
+        input,
+        select,
+        textarea {
+            font: inherit
+        }
+
+        img {
+            max-width: 100%
+        }
+
+        .container {
+            width: min(1180px, calc(100% - 44px));
+            margin: auto
+        }
+
+        .topline {
+            background: #171717;
+            color: #e8e2dc;
+            font-size: 11px;
+            padding: 9px 0;
+            letter-spacing: .3px
+        }
+
+        .topline .container {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .topline i {
+            color: var(--accent2);
+            margin-right: 7px
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: #fff;
+            border-bottom: 1px solid #eee;
+            box-shadow: 0 5px 22px #00000008
+        }
+
+        .header-inner {
+            height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            min-width: 0
+        }
+
+        .brand-mark {
+            width: 44px;
+            height: 44px;
+            display: grid;
+            place-items: center;
+            background: var(--ink);
+            color: var(--accent2);
+            font: 800 17px Manrope;
+            border-radius: 50%;
+            letter-spacing: -1px
+        }
+
+        .brand-name {
+            font: 800 23px Manrope;
+            letter-spacing: 1px;
+            color: var(--ink);
+            white-space: nowrap
+        }
+
+        .brand-name span {
+            color: var(--accent)
+        }
+
+        .brand-tag {
+            display: block;
+            font-size: 8px;
+            letter-spacing: 2.6px;
+            color: #888;
+            font-weight: 700;
+            margin-top: 2px
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 25px
+        }
+
+        nav a {
+            font-size: 12px;
+            font-weight: 700;
+            color: #48433f;
+            transition: .2s
+        }
+
+        nav a:hover {
+            color: var(--accent)
+        }
+
+        .nav-cta,
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            background: var(--ink);
+            color: #fff;
+            padding: 14px 21px;
+            border-radius: 2px;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: .2s;
+            border: 1px solid var(--ink);
+            cursor: pointer
+        }
+
+        .nav-cta:hover,
+        .btn:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #fff;
+            transform: translateY(-2px)
+        }
+
+        .menu-toggle {
+            display: none;
+            background: var(--ink);
+            color: white;
+            border: 0;
+            width: 42px;
+            height: 42px;
+            border-radius: 2px;
+            font-size: 18px
+        }
+
+        .top-banners {
+            padding: 22px 0 0;
+            background: #fff
+        }
+
+        .top-banner-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 14px
+        }
+
+        .top-banner-link {
+            display: block;
+            width: 100%;
+            overflow: hidden;
+            border-radius: 5px 28px 5px 28px;
+            background: #eee
+        }
+
+        .top-banner-link img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain
+        }
+
+        .top-banner-action {
+            display: flex;
+            justify-content: center;
+            margin: 5px auto 0
+        }
+
+        .top-banner-action .btn {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #fff
+        }
+
+        .top-banner-action .btn:hover {
+            background: var(--ink);
+            border-color: var(--ink)
+        }
+
+        .hero {
+            position: relative;
+            isolation: isolate;
+            min-height: 590px;
+            display: flex;
+            align-items: center;
+            color: white;
+            background: linear-gradient(90deg, rgba(17, 17, 17, .86), rgba(17, 17, 17, .55) 52%, rgba(17, 17, 17, .08)), url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=2000&q=85') center/cover
+        }
+
+        .hero:after {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            right: 6%;
+            top: 13%;
+            width: 280px;
+            height: 74%;
+            border: 1px solid #ffffff35
+        }
+
+        .hero-content {
+            padding: 85px 0;
+            max-width: 700px
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #e3c5a8;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 20px
+        }
+
+        .eyebrow:before {
+            content: "";
+            width: 32px;
+            height: 1px;
+            background: var(--accent2)
+        }
+
+        .hero h1 {
+            font: 800 clamp(44px, 6.4vw, 78px)/1.04 Manrope;
+            letter-spacing: -3px;
+            max-width: 720px
+        }
+
+        .hero h1 span {
+            color: #d6b18e
+        }
+
+        .hero p {
+            color: #eee9e4;
+            font-size: 15px;
+            line-height: 1.9;
+            max-width: 560px;
+            margin: 24px 0 29px
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .btn-light {
+            background: transparent;
+            border-color: #ffffff9c;
+            color: #fff
+        }
+
+        .btn-light:hover {
+            background: #fff;
+            border-color: #fff;
+            color: var(--ink)
+        }
+
+        .hero-note {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-top: 43px;
+            color: #eee;
+            font-size: 11px
+        }
+
+        .hero-note span {
+            display: flex;
+            align-items: center;
+            gap: 8px
+        }
+
+        .hero-note i {
+            color: #d6b18e
+        }
+
+        .marquee {
+            background: var(--accent);
+            color: #fff;
+            padding: 16px 0;
+            overflow: hidden
+        }
+
+        .marquee-inner {
+            display: flex;
+            justify-content: space-around;
+            gap: 22px;
+            flex-wrap: wrap;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.6px
+        }
+
+        .marquee i {
+            margin-right: 8px
+        }
+
+        section {
+            padding: 82px 0
+        }
+
+        .section-head {
+            text-align: center;
+            max-width: 690px;
+            margin: 0 auto 42px
+        }
+
+        .kicker {
+            font-size: 10px;
+            color: #a77a53;
+            font-weight: 800;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            margin-bottom: 12px
+        }
+
+        .section-head h2 {
+            font: 800 clamp(30px, 4vw, 45px)/1.16 Manrope;
+            letter-spacing: -1.5px
+        }
+
+        .section-head p {
+            font-size: 13px;
+            line-height: 1.9;
+            color: var(--muted);
+            margin-top: 13px
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 58px;
+            align-items: center
+        }
+
+        .intro-image {
+            position: relative;
+            min-height: 480px;
+            background: url('https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=1100&q=85') center/cover;
+            cursor: pointer
+        }
+
+        .intro-image:after {
+            content: "";
+            position: absolute;
+            inset: 17px -17px -17px 17px;
+            border: 2px solid var(--accent);
+            z-index: -1
+        }
+
+        .intro-copy h2 {
+            font: 800 clamp(31px, 4vw, 46px)/1.16 Manrope;
+            letter-spacing: -1.7px
+        }
+
+        .intro-copy p {
+            font-size: 13px;
+            line-height: 2;
+            color: var(--muted);
+            margin: 18px 0
+        }
+
+        .check-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin: 25px 0 30px
+        }
+
+        .check-list span {
+            font-size: 12px;
+            font-weight: 700;
+            color: #48433f
+        }
+
+        .check-list i {
+            color: var(--accent);
+            margin-right: 8px
+        }
+
+        .collections {
+            background: var(--paper)
+        }
+
+        .collection-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px
+        }
+
+        .collection-card {
+            position: relative;
+            min-height: 470px;
+            overflow: hidden;
+            background: #ddd;
+            cursor: pointer
+        }
+
+        .collection-card img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: .6s
+        }
+
+        .collection-card:hover img {
+            transform: scale(1.055)
+        }
+
+        .collection-card:after {
+            content: "";
+            position: absolute;
+            inset: 35% 0 0;
+            background: linear-gradient(transparent, #171717c9)
+        }
+
+        .collection-content {
+            position: absolute;
+            z-index: 1;
+            left: 32px;
+            bottom: 30px;
+            color: #fff
+        }
+
+        .collection-content small {
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #e6c8ab;
+            font-weight: 800
+        }
+
+        .collection-content h3 {
+            font: 800 clamp(28px, 4vw, 42px) Manrope;
+            margin: 7px 0 15px
+        }
+
+        .collection-content span {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            border-bottom: 1px solid #ffffffa8;
+            padding-bottom: 7px
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px
+        }
+
+        .category {
+            background: #fff;
+            border: 1px solid var(--line);
+            padding: 26px 19px;
+            transition: .25s;
+            cursor: pointer
+        }
+
+        .category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px #0000000c;
+            border-color: #d6b18e
+        }
+
+        .category-icon {
+            width: 48px;
+            height: 48px;
+            display: grid;
+            place-items: center;
+            background: #f2ebe4;
+            color: #9b704d;
+            font-size: 20px;
+            margin-bottom: 19px
+        }
+
+        .category h3 {
+            font: 800 15px Manrope;
+            margin-bottom: 8px
+        }
+
+        .category p {
+            font-size: 11px;
+            line-height: 1.8;
+            color: var(--muted)
+        }
+
+        .feature {
+            background: #171717;
+            color: #fff;
+            position: relative;
+            overflow: hidden
+        }
+
+        .feature .section-head h2 {
+            color: #fff
+        }
+
+        .feature .section-head p {
+            color: #c2bbb4
+        }
+
+        .feature .kicker {
+            color: #d6b18e
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px
+        }
+
+        .feature-card {
+            border: 1px solid #ffffff25;
+            padding: 27px 23px
+        }
+
+        .feature-card i {
+            font-size: 24px;
+            color: #d6b18e;
+            margin-bottom: 18px
+        }
+
+        .feature-card h3 {
+            font: 800 16px Manrope;
+            margin-bottom: 9px
+        }
+
+        .feature-card p {
+            font-size: 11px;
+            line-height: 1.9;
+            color: #c5bfba
+        }
+
+        .lookbook-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 1fr 1fr;
+            gap: 15px
+        }
+
+        .look {
+            position: relative;
+            min-height: 300px;
+            overflow: hidden;
+            cursor: pointer;
+            background: #ddd
+        }
+
+        .look img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: .5s
+        }
+
+        .look:hover img {
+            transform: scale(1.06)
+        }
+
+        .look:after {
+            content: "";
+            position: absolute;
+            inset: 45% 0 0;
+            background: linear-gradient(transparent, #171717bd)
+        }
+
+        .look-label {
+            position: absolute;
+            z-index: 1;
+            left: 20px;
+            bottom: 20px;
+            color: white;
+            font: 800 16px Manrope
+        }
+
+        .look-label small {
+            display: block;
+            color: #e4c5a5;
+            font: 800 9px 'DM Sans';
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 5px
+        }
+
+        .cta-band {
+            background: #e9ded2;
+            padding: 48px 0
+        }
+
+        .cta-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px
+        }
+
+        .cta-inner h2 {
+            font: 800 clamp(24px, 3vw, 36px) Manrope;
+            max-width: 700px;
+            letter-spacing: -1px
+        }
+
+        .cta-inner p {
+            font-size: 12px;
+            color: #65584d;
+            margin-top: 8px
+        }
+
+        .contact {
+            background: var(--paper)
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: .85fr 1.15fr;
+            gap: 24px
+        }
+
+        .contact-panel {
+            background: #171717;
+            color: #fff;
+            padding: 35px
+        }
+
+        .contact-panel h3 {
+            font: 800 25px Manrope;
+            margin-bottom: 12px
+        }
+
+        .contact-panel>p {
+            font-size: 12px;
+            line-height: 1.9;
+            color: #c7c0ba;
+            margin-bottom: 28px
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 13px;
+            margin: 21px 0;
+            align-items: flex-start
+        }
+
+        .contact-item i {
+            color: #d6b18e;
+            font-size: 17px;
+            margin-top: 3px;
+            width: 20px
+        }
+
+        .contact-item strong {
+            display: block;
+            font-size: 12px;
+            margin-bottom: 4px
+        }
+
+        .contact-item span {
+            font-size: 11px;
+            color: #c7c0ba;
+            line-height: 1.7
+        }
+
+        .contact-form {
+            background: #fff;
+            padding: 35px;
+            border: 1px solid var(--line)
+        }
+
+        .contact-form h3 {
+            font: 800 23px Manrope;
+            margin-bottom: 8px
+        }
+
+        .contact-form>p {
+            font-size: 12px;
+            color: var(--muted);
+            margin-bottom: 24px
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px
+        }
+
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 7px
+        }
+
+        .field.full {
+            grid-column: 1/-1
+        }
+
+        .field label {
+            font-size: 10px;
+            font-weight: 800;
+            color: #4c4641
+        }
+
+        .field input,
+        .field select,
+        .field textarea {
+            width: 100%;
+            border: 1px solid #ded9d3;
+            background: #fcfbfa;
+            padding: 13px;
+            border-radius: 2px;
+            font-size: 12px;
+            outline: none
+        }
+
+        .field input:focus,
+        .field select:focus,
+        .field textarea:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px #b98b621c
+        }
+
+        .contact-form button {
+            width: 100%;
+            margin-top: 18px
+        }
+
+        .form-hint {
+            font-size: 10px;
+            color: #888;
+            margin-top: 12px;
+            line-height: 1.6
+        }
+
+        footer {
+            background: #111;
+            color: #d5d0cb;
+            padding: 53px 0 20px
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr 1fr;
+            gap: 32px
+        }
+
+        .footer-brand p {
+            font-size: 11px;
+            color: #aaa29b;
+            line-height: 1.9;
+            margin-top: 16px;
+            max-width: 280px
+        }
+
+        footer h4 {
+            font: 800 12px Manrope;
+            color: #fff;
+            margin-bottom: 17px
+        }
+
+        footer ul {
+            list-style: none
+        }
+
+        footer li {
+            margin: 11px 0
+        }
+
+        footer li a {
+            font-size: 11px;
+            color: #b9b2ac
+        }
+
+        footer li a:hover {
+            color: #d6b18e
+        }
+
+        .socials {
+            display: flex;
+            gap: 9px;
+            margin-top: 17px
+        }
+
+        .socials a {
+            width: 34px;
+            height: 34px;
+            border: 1px solid #ffffff35;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            color: #fff
+        }
+
+        .socials a:hover {
+            background: var(--accent);
+            border-color: var(--accent)
+        }
+
+        .copyright {
+            border-top: 1px solid #ffffff20;
+            margin-top: 38px;
+            padding-top: 19px;
+            text-align: center;
+            color: #89827c;
+            font-size: 10px;
+            line-height: 1.8
+        }
+
+        .float-wa {
+            position: fixed;
+            right: 22px;
+            bottom: 112px;
+            z-index: 900;
+            background: var(--green);
+            color: white;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            font-size: 27px;
+            box-shadow: 0 8px 25px #0003
+        }
+
+        .float-wa:hover {
+            transform: translateY(-3px)
+        }
+
+        .sticky-bottom-banner {
+            position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 950;
+            background: rgba(23, 23, 23, .98);
+            padding: 5px 12px;
+            box-shadow: 0 -7px 24px #0003;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-bottom: max(5px, env(safe-area-inset-bottom))
+        }
+
+        .sticky-bottom-banner img {
+            display: block;
+            width: 100%;
+            max-width: 760px;
+            height: clamp(46px, 8vw, 82px);
+            object-fit: contain;
+            object-position: center
+        }
+
+        [data-wa-image],
+        .look,
+        .category,
+        .collection-card {
+            cursor: pointer
+        }
+
+        @media(max-width:900px) {
+            nav {
+                gap: 14px
+            }
+
+            nav a {
+                font-size: 11px
+            }
+
+            .category-grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+        }
+
+        @media(max-width:700px) {
+
+            html,
+            body {
+                width: 100%;
+                max-width: 100%;
+                overflow-x: clip
+            }
+
+            .container {
+                width: calc(100% - 28px);
+                max-width: 100%
+            }
+
+            .topline .container {
+                justify-content: center;
+                text-align: center
+            }
+
+            .header-inner {
+                height: 70px
+            }
+
+            .brand-name {
+                font-size: 20px
+            }
+
+            .brand-mark {
+                width: 39px;
+                height: 39px
+            }
+
+            .menu-toggle {
+                display: block
+            }
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: #fff;
+                padding: 15px 22px 22px;
+                box-shadow: 0 15px 20px #00000015;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0
+            }
+
+            nav.open {
+                display: flex
+            }
+
+            nav a {
+                padding: 12px 4px;
+                border-bottom: 1px solid var(--line);
+                font-size: 13px
+            }
+
+            .nav-cta {
+                margin-top: 12px
+            }
+
+            .top-banners {
+                padding: 12px 0 0
+            }
+
+            .top-banner-stack {
+                gap: 9px
+            }
+
+            .top-banner-link {
+                border-radius: 4px 18px 4px 18px
+            }
+
+            .hero {
+                min-height: 590px;
+                background: linear-gradient(90deg, #111111e8, #1111119c), url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85') center/cover
+            }
+
+            .hero-content {
+                padding: 65px 0
+            }
+
+            .hero h1 {
+                font-size: clamp(39px, 10vw, 54px);
+                letter-spacing: -2px
+            }
+
+            .hero p {
+                font-size: 13px
+            }
+
+            .hero-note {
+                gap: 13px;
+                margin-top: 32px
+            }
+
+            .marquee-inner {
+                justify-content: center;
+                gap: 14px 22px;
+                font-size: 9px
+            }
+
+            section {
+                padding: 60px 0
+            }
+
+            .intro-grid {
+                grid-template-columns: 1fr;
+                gap: 34px
+            }
+
+            .intro-image {
+                min-height: 330px;
+                margin-right: 12px
+            }
+
+            .collection-grid {
+                grid-template-columns: 1fr
+            }
+
+            .collection-card {
+                min-height: 430px
+            }
+
+            .collection-content {
+                left: 23px;
+                bottom: 24px
+            }
+
+            .category-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 10px
+            }
+
+            .category {
+                padding: 20px 15px
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 11px
+            }
+
+            .feature-card {
+                padding: 22px 17px
+            }
+
+            .lookbook-grid {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .look:first-child {
+                grid-column: 1/-1;
+                min-height: 300px
+            }
+
+            .look {
+                min-height: 230px
+            }
+
+            .cta-inner {
+                align-items: flex-start;
+                flex-direction: column
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr
+            }
+
+            .contact-panel,
+            .contact-form {
+                padding: 26px 21px
+            }
+
+            .footer-grid {
+                gap: 26px 17px
+            }
+
+            .float-wa {
+                right: 13px;
+                bottom: 77px;
+                width: 50px;
+                height: 50px
+            }
+
+            .sticky-bottom-banner {
+                padding: 3px 7px;
+                padding-bottom: max(3px, env(safe-area-inset-bottom))
+            }
+
+            .sticky-bottom-banner img {
+                height: 56px
+            }
+
+            body {
+                padding-bottom: 68px
+            }
+        }
+
+        @media(max-width:430px) {
+            .container {
+                width: calc(100% - 24px)
+            }
+
+            .brand-name {
+                font-size: clamp(16px, 4.5vw, 19px);
+                letter-spacing: .3px
+            }
+
+            .brand-tag {
+                font-size: 7px;
+                letter-spacing: 1.7px
+            }
+
+            .header-inner {
+                gap: 9px
+            }
+
+            .hero h1 {
+                font-size: 39px
+            }
+
+            .hero-actions .btn {
+                width: 100%
+            }
+
+            .hero-note {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                font-size: 10px
+            }
+
+            .collection-card {
+                min-height: 360px
+            }
+
+            .collection-content h3 {
+                font-size: 30px
+            }
+
+            .category-grid {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .category {
+                padding: 18px 12px
+            }
+
+            .category h3 {
+                font-size: 13px
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .feature-card {
+                padding: 19px 13px
+            }
+
+            .lookbook-grid {
+                grid-template-columns: 1fr
+            }
+
+            .look:first-child {
+                grid-column: auto
+            }
+
+            .look {
+                min-height: 250px
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr
+            }
+
+            .field.full {
+                grid-column: auto
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .footer-brand {
+                grid-column: 1/-1
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="topline">
+        <div class="container">
+            <span><i class="fa-solid fa-shirt"></i> MPL LIFESTYLE — MEN'S & WOMEN'S FASHION</span>
+            <span><i class="fa-regular fa-clock"></i> Everyday Style · New Looks · Easy Enquiries</span>
+        </div>
+    </div>
+    <header>
+        <div class="container header-inner">
+            <a class="brand" href="#home"><span class="brand-mark">MPL</span><span><span class="brand-name">MPL
+                        <span>LIFESTYLE</span></span><span class="brand-tag">STYLE THAT MOVES WITH YOU</span></span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><i
+                    class="fa-solid fa-bars"></i></button>
+            <nav id="mainNav">
+                <a href="#home">Home</a><a href="#about">About</a><a href="#collections">Collections</a><a
+                    href="#categories">Categories</a><a href="#lookbook">Style Edit</a><a href="#contact">Contact</a>
+                <a class="nav-cta" href="#" data-wa>Shop on WhatsApp <i class="fa-solid fa-arrow-right"></i></a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <!-- Keep your promotional artwork in image.jpg -->
+        <section class="top-banners" aria-label="MPL Lifestyle promotional banner">
+            <div class="container top-banner-stack">
+                <a class="top-banner-link" href="#" data-wa aria-label="Explore MPL Lifestyle on WhatsApp"><img
+                        src="./image.jpg" alt="MPL Lifestyle fashion promotional banner"></a>
+                <div class="top-banner-action"><a class="btn" href="#" data-wa><i class="fa-brands fa-whatsapp"></i>
+                        Explore on WhatsApp</a></div>
+            </div>
+        </section>
+        <section class="hero" id="home" data-wa-image>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="eyebrow">Men · Women · Everyday Fashion</div>
+                    <h1>Wear Your Style.<br><span>Own Your Moment.</span></h1>
+                    <p>Discover fashion that feels as good as it looks. From effortless everyday essentials to standout
+                        styles, MPL Lifestyle brings together men's and women's looks for every mood and moment.</p>
+                    <div class="hero-actions"><a class="btn" href="#" data-wa>Explore Collection <i
+                                class="fa-solid fa-arrow-right"></i></a><a class="btn btn-light"
+                            href="#collections">Discover More</a></div>
+                    <div class="hero-note"><span><i class="fa-solid fa-shirt"></i> Styles for everyone</span><span><i
+                                class="fa-solid fa-star"></i> Everyday favourites</span><span><i
+                                class="fa-solid fa-heart"></i> Made for your vibe</span></div>
+                </div>
+            </div>
+        </section>
+        <div class="marquee">
+            <div class="container marquee-inner">
+                <span><i class="fa-solid fa-circle"></i> MEN'S COLLECTION</span><span><i class="fa-solid fa-circle"></i>
+                    WOMEN'S COLLECTION</span><span><i class="fa-solid fa-circle"></i> CASUAL TO STATEMENT</span><span><i
+                        class="fa-solid fa-circle"></i> FIND YOUR EVERYDAY LOOK</span>
+            </div>
+        </div>
+        <section id="about">
+            <div class="container intro-grid">
+                <div class="intro-image" data-wa-image role="img" aria-label="Fashion collection inspiration"></div>
+                <div class="intro-copy">
+                    <div class="kicker">A Little About MPL</div>
+                    <h2>Fashion For Every Side Of You.</h2>
+                    <p>MPL Lifestyle is your destination for men's and women's fashion, bringing together versatile
+                        looks that fit your day, your plans and your personal style.</p>
+                    <p>Whether you love clean everyday basics, relaxed casual outfits or looks that make a statement,
+                        explore styles that help you feel confident and comfortable in what you wear.</p>
+                    <div class="check-list"><span><i class="fa-solid fa-check"></i> Men's fashion</span><span><i
+                                class="fa-solid fa-check"></i> Women's fashion</span><span><i
+                                class="fa-solid fa-check"></i> Everyday essentials</span><span><i
+                                class="fa-solid fa-check"></i> Style for every mood</span></div>
+                    <a class="btn" href="#" data-wa>Connect With MPL <i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </section>
+        <section class="collections" id="collections">
+            <div class="container">
+                <div class="section-head">
+                    <div class="kicker">Find Your Look</div>
+                    <h2>Explore The Collections</h2>
+                    <p>Two wardrobes, endless ways to express yourself. Discover fashion picks for him and her.</p>
+                </div>
+                <div class="collection-grid">
+                    <div class="collection-card" data-wa-image><img
+                            src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=1100&q=85"
+                            alt="Men's contemporary fashion">
+                        <div class="collection-content"><small>Made for his everyday</small>
+                            <h3>Men's Edit</h3><span>Explore Men's Styles <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <div class="collection-card" data-wa-image><img
+                            src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85"
+                            alt="Women's fashion collection">
+                        <div class="collection-content"><small>Made for her moments</small>
+                            <h3>Women's Edit</h3><span>Explore Women's Styles <i
+                                    class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="categories">
+            <div class="container">
+                <div class="section-head">
+                    <div class="kicker">Style Your Way</div>
+                    <h2>Shop By Vibe</h2>
+                    <p>From laid-back days to plans that call for something extra, find a look that feels like you.</p>
+                </div>
+                <div class="category-grid">
+                    <div class="category" data-wa-image>
+                        <div class="category-icon"><i class="fa-solid fa-person"></i></div>
+                        <h3>Men's Casualwear</h3>
+                        <p>Easygoing styles for everyday plans and off-duty moments.</p>
+                    </div>
+                    <div class="category" data-wa-image>
+                        <div class="category-icon"><i class="fa-solid fa-person-dress"></i></div>
+                        <h3>Women's Fashion</h3>
+                        <p>Fresh looks, versatile pieces and expressive styling.</p>
+                    </div>
+                    <div class="category" data-wa-image>
+                        <div class="category-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3>Everyday Essentials</h3>
+                        <p>Wardrobe staples that make getting dressed simple.</p>
+                    </div>
+                    <div class="category" data-wa-image>
+                        <div class="category-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3>Statement Looks</h3>
+                        <p>Standout outfit inspiration for your next occasion.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="feature">
+            <div class="container">
+                <div class="section-head">
+                    <div class="kicker">The MPL Feeling</div>
+                    <h2>More Than Just What You Wear</h2>
+                    <p>Your style should feel personal, effortless and ready for wherever the day takes you.</p>
+                </div>
+                <div class="feature-grid">
+                    <div class="feature-card"><i class="fa-solid fa-fingerprint"></i>
+                        <h3>Your Own Expression</h3>
+                        <p>Explore different looks and make each outfit your own.</p>
+                    </div>
+                    <div class="feature-card"><i class="fa-solid fa-arrows-rotate"></i>
+                        <h3>Versatile Styling</h3>
+                        <p>Discover pieces and combinations for different moments.</p>
+                    </div>
+                    <div class="feature-card"><i class="fa-solid fa-comments"></i>
+                        <h3>Easy Enquiries</h3>
+                        <p>Message the MPL team to ask about styles, availability and details.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="lookbook">
+            <div class="container">
+                <div class="section-head">
+                    <div class="kicker">A Dose Of Inspiration</div>
+                    <h2>The Style Edit</h2>
+                    <p>Get inspired by looks that move from everyday comfort to moments worth dressing up for.</p>
+                </div>
+                <div class="lookbook-grid">
+                    <div class="look" data-wa-image><img
+                            src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=85"
+                            alt="Fashion street style">
+                        <div class="look-label"><small>01 / Everyday</small>Effortless Looks</div>
+                    </div>
+                    <div class="look" data-wa-image><img
+                            src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=85"
+                            alt="Women's style inspiration">
+                        <div class="look-label"><small>02 / Expression</small>Own Your Look</div>
+                    </div>
+                    <div class="look" data-wa-image><img
+                            src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=85"
+                            alt="Men's smart casual style">
+                        <div class="look-label"><small>03 / Confidence</small>Modern Classics</div>
+                    </div>
+                </div>
+                <p style="text-align:center;color:#888;font-size:10px;margin-top:17px">Images are illustrative fashion
+                    references. Replace with MPL Lifestyle's actual product and collection photos before publishing.</p>
+            </div>
+        </section>
+        <div class="cta-band">
+            <div class="container cta-inner">
+                <div>
+                    <h2>Your Next Favourite Look Is Waiting.</h2>
+                    <p>Tell us what you're looking for and connect with MPL Lifestyle on WhatsApp.</p>
+                </div><a class="btn" href="#" data-wa>Let's Talk Style <i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section-head">
+                    <div class="kicker">Get In Touch</div>
+                    <h2>Let's Find Your Style</h2>
+                    <p>Have a question about a collection or looking for something specific? Send us an enquiry.</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-panel">
+                        <h3>Connect With MPL</h3>
+                        <p>We're here to help with your fashion enquiries. Reach out to ask about men's and women's
+                            styles, product details and availability.</p>
+                        <div class="contact-item"><i class="fa-brands fa-whatsapp"></i>
+                            <div><strong>WhatsApp</strong><span>Message us for quick style enquiries</span></div>
+                        </div>
+                        <div class="contact-item"><i class="fa-solid fa-shirt"></i>
+                            <div><strong>Collections</strong><span>Men's and women's lifestyle fashion</span></div>
+                        </div>
+                        <div class="contact-item"><i class="fa-regular fa-envelope"></i>
+                            <div><strong>Product Enquiries</strong><span>Ask us about styles and availability</span>
+                            </div>
+                        </div>
+                        <a href="#" data-wa class="btn" style="margin-top:12px"><i class="fa-brands fa-whatsapp"></i>
+                            Chat With Us</a>
+                    </div>
+                    <form class="contact-form" id="enquiryForm">
+                        <h3>Send A Style Enquiry</h3>
+                        <p>Fill in a few details. Your enquiry will open as a WhatsApp message.</p>
+                        <div class="form-grid">
+                            <div class="field"><label for="name">Your Name *</label><input id="name" required
+                                    placeholder="Enter your name"></div>
+                            <div class="field"><label for="phone">Mobile Number *</label><input id="phone" required
+                                    type="tel" placeholder="Your phone number"></div>
+                            <div class="field"><label for="email">Email Address</label><input id="email" type="email"
+                                    placeholder="name@example.com"></div>
+                            <div class="field"><label for="gender">Shopping For</label><select id="gender">
+                                    <option>Men</option>
+                                    <option>Women</option>
+                                    <option>Both</option>
+                                    <option>Gift / Not sure</option>
+                                </select></div>
+                            <div class="field"><label for="category">Interested In</label><select id="category">
+                                    <option>Casualwear</option>
+                                    <option>Everyday Essentials</option>
+                                    <option>Statement / Occasion Wear</option>
+                                    <option>New Arrivals</option>
+                                    <option>Other</option>
+                                </select></div>
+                            <div class="field"><label for="size">Preferred Size (optional)</label><input id="size"
+                                    placeholder="e.g. M, L, XL"></div>
+                            <div class="field full"><label for="message">Your Enquiry</label><textarea id="message"
+                                    rows="4" placeholder="Tell us what you're looking for..."></textarea></div>
+                        </div>
+                        <button class="btn" type="submit">Send Enquiry on WhatsApp <i
+                                class="fa-brands fa-whatsapp"></i></button>
+                        <p class="form-hint">This form prepares a WhatsApp message. It does not store your details in a
+                            website database.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Keep your fixed promotional artwork in banner.jpg -->
+    <a class="sticky-bottom-banner" href="#" data-wa aria-label="Contact MPL Lifestyle on WhatsApp"><img
+            src="./banner.jpg" alt="MPL Lifestyle — Connect with us"></a>
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark">MPL</span><span><span
+                                class="brand-name" style="color:white">MPL <span>LIFESTYLE</span></span><span
+                                class="brand-tag" style="color:#aaa">STYLE THAT MOVES WITH YOU</span></span></a>
+                    <p>Bringing men's and women's lifestyle fashion together with looks for everyday comfort, confidence
+                        and self-expression.</p>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#about">About MPL</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#lookbook">Style Edit</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Collections</h4>
+                    <ul>
+                        <li><a href="#collections">Men's Edit</a></li>
+                        <li><a href="#collections">Women's Edit</a></li>
+                        <li><a href="#categories">Everyday Essentials</a></li>
+                        <li><a href="#categories">Statement Looks</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Stay Connected</h4>
+                    <p style="font-size:11px;line-height:1.8;color:#aaa">Follow MPL Lifestyle and connect with us for
+                        collection enquiries.</p>
+                    <div class="socials"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a
+                            href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#"
+                            aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a><a href="#" data-wa
+                            aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div>
+                </div>
+            </div>
+            <div class="copyright">© <span id="year"></span> MPL Lifestyle. All rights reserved.<br>Product
+                availability, pricing and collection details can be confirmed directly with our team.</div>
+        </div>
+    </footer>
+    <a class="float-wa" href="#" data-wa aria-label="Chat with MPL Lifestyle on WhatsApp"><i
+            class="fa-brands fa-whatsapp"></i></a>
+    <script>
+        // CENTRAL WHATSAPP SETTINGS — update the number here only.
+        // Format: country code + mobile number, digits only.
+        const MPL_WHATSAPP_NUMBER = "918349407595";
+        const MPL_DEFAULT_MESSAGE = "Hello I Want !D.";
+        function whatsappUrl(message = MPL_DEFAULT_MESSAGE) { return `https://wa.me/${MPL_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`; }
+        document.querySelectorAll('[data-wa]').forEach(el => { el.href = whatsappUrl(); el.target = "_blank"; el.rel = "noopener noreferrer"; });
+        document.querySelectorAll('[data-wa-image]').forEach(el => {
+            el.addEventListener('click', event => {
+                if (event.target.closest('a,button,input,select,textarea')) return;
+                window.open(whatsappUrl("Hello MPL Lifestyle! I am interested in exploring your fashion collection."), "_blank", "noopener,noreferrer");
+            });
+        });
+        const toggle = document.getElementById('menuToggle'), nav = document.getElementById('mainNav');
+        toggle.addEventListener('click', () => { nav.classList.toggle('open'); toggle.innerHTML = nav.classList.contains('open') ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>'; });
+        nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { nav.classList.remove('open'); toggle.innerHTML = '<i class="fa-solid fa-bars"></i>'; }));
+        document.getElementById('year').textContent = new Date().getFullYear();
+        document.getElementById('enquiryForm').addEventListener('submit', event => {
+            event.preventDefault();
+            const val = id => document.getElementById(id).value.trim();
+            const message = `Hello MPL Lifestyle! I have a fashion enquiry.
+
+Name: ${val('name')}
+Mobile: ${val('phone')}
+Email: ${val('email') || 'Not provided'}
+Shopping For: ${val('gender')}
+Interested In: ${val('category')}
+Preferred Size: ${val('size') || 'Not provided'}
+Enquiry: ${val('message') || 'I would like to know more about your collection.'}`;
+            window.open(whatsappUrl(message), '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+
+</html>
