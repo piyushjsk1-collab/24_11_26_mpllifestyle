@@ -961,8 +961,7 @@
         // Replace this single number with your WhatsApp number including country code, without + or spaces.
         const WHATSAPP_NUMBER = '91809735149';
         const WHATSAPP_LINK = `https://dgxservice.site/uniquestudio}`;
-        const DEFAULT_MESSAGE = 'Hi I Want !D.';
-        const OFFER_MESSAGE = 'Hi I Want !D.';
+        
         function whatsappUrl(message) { return `${WHATSAPP_LINK}?text=${encodeURIComponent(message)}`; }
         document.querySelectorAll('.wa-link').forEach(el => el.href = whatsappUrl(DEFAULT_MESSAGE));
         document.querySelectorAll('.wa-offer').forEach(el => el.href = whatsappUrl(OFFER_MESSAGE));
